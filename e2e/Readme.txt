@@ -1,5 +1,40 @@
-### Command to execute a simple test:
+### Details:
+1. The files that contains tests needs to end with : "test.ts" or "specs.ts". Its almost the same, but standard is 
+"specs.ts".
+2. 
 
+
+### Commands
+
+# Headless:
+npx playwright test
+
+# Not Headless, Browser visible:
 npx playwright test --headed
-// --headed used to show the browser
 
+# Show Playright Console while executing:
+npx playwright test --ui
+
+# Select another browser:
+npx playwright test --project firefox --headed
+
+# Run just a specific test by giving its name and the linu number, also to run only in webkit:
+npx playwright test example.spec.ts:11 --project webkit
+
+# Run a specific test in a specific folder and file name:
+npx playwright test tests/todo-page --project webkit
+npx playwright test tests/test_001 --project webkit
+
+# Run a specific test by giving the exact test name:
+npx playwright test example.spec.ts -g "get started link" --project chromium
+
+# Run all test but ignored a specific test title:
+npx playwright test example.spec.ts
+ --grep-invert "get started link" --project chromium  
+
+# To run just the last test in a .spec.ts file, that previous failled, add this :
+--last-failed
+npx playwright test tests/test_001 --project webkit --last-failed
+
+# Show test report:
+npx playwright show-report 
