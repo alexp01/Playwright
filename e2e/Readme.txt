@@ -1,7 +1,8 @@
 ### Details:
 1. The files that contains tests needs to end with : "test.ts" or "specs.ts". Its almost the same, but standard is 
 "specs.ts".
-2. 
+2. All actions : https://playwright.dev/docs/api/class-locator
+3. 
 
 
 ### Commands
@@ -38,3 +39,6 @@ npx playwright test tests/test_001 --project webkit --last-failed
 
 # Show test report:
 npx playwright show-report 
+
+# Start the click and record option:
+npx playwright codegen demo.playwright.dev/todomvc
