@@ -42,3 +42,20 @@ npx playwright show-report
 
 # Start the click and record option:
 npx playwright codegen demo.playwright.dev/todomvc
+
+
+
+
+### HowTo
+
+# Do a breakpoint where you and also execute other commands. The solution is to use 2 terminals one to
+start the test and another for the extra commands.
+
+test_003_list_of_elements.spec
+Add as header: import { debugRepl } from '../helpers/debugRepl';
+As a breakpoint : await debugRepl({ page, expect }); // ⏸ pause here and try commands live
+In terminal execute your test : npx playwright test tests/test_003 --project chromium --headed
+Wait for this in T1: ⏸  Test paused. In another terminal run:  nc localhost 5001
+Your test will pause.
+Open a new terminal and type : "nc localhost 5001" -> you will see "pw>"
+here you can execute commands that will imediatly have an impact on your Debug Browser.

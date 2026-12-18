@@ -12,7 +12,24 @@ test('test', async ({ page }) => {
   await page.getByRole('textbox', { name: 'What needs to be done?' }).press('Enter');
   await page.locator('html').click();
   
-  await debugRepl({ page, expect }); // ⏸ pause here and try commands live
+  // This will pause the test when executed from terminal 1
+  // And then in another terminal you can fire additional commands.
+
+  // await debugRepl({ page, expect }); // ⏸ pause here and try commands live
+
+  // details:
+  // Add as header: import { debugRepl } from '../helpers/debugRepl';
+  // As a breakpoint : await debugRepl({ page, expect }); // ⏸ pause here and try commands live
+  // In terminal execute your test : npx playwright test tests/test_003 --project chromium --headed
+  // Wait for this in T1: ⏸  Test paused. In another terminal run:  nc localhost 5001
+  // Your test will pause.
+  // Open a new terminal and type : "nc localhost 5001" -> you will see "pw>"
+  // here you can execute commands that will imediatly have an impact on your Debug Browser.
+
+  await page.pause(); // this is a normal pause.
+  
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('Item 99');
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).press('Enter');
 
   // Verify that radio button is not ticked.
   await expect(
