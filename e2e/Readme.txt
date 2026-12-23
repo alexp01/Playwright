@@ -1,3 +1,9 @@
+### todo
+- check how to sniff the browser console and catch a specific string.
+- how to check the network traffic and verify if a call is made.
+- check Cookies and LocalStorage values
+
+
 ### Details:
 1. The files that contains tests needs to end with : "test.ts" or "specs.ts". Its almost the same, but standard is 
 "specs.ts".
@@ -75,3 +81,4 @@ console.log('Number of completed items:', await todoItems.count());
 
 https://www.w3schools.com/playwright/practice/todo.html
 https://demo.playwright.dev/todomvc/#/
+https://www.w3schools.com/playwright/practice/index.html (login student, w3schools)

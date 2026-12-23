@@ -1,6 +1,10 @@
 import { test, expect } from '@playwright/test';
 import { debugRepl } from '../helpers/debugRepl';
 
+// This test is to see how can you execute a command on Live and have a feedback on browser.
+// It needs 2 Terminals
+
+
 test('test', async ({ page }) => {
   await page.goto('https://demo.playwright.dev/todomvc/#/');
   await page.getByRole('textbox', { name: 'What needs to be done?' }).click();

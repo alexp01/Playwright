@@ -1,6 +1,8 @@
 // @ts-check
 import { test, expect } from '@playwright/test';
 
+// This test is doing a console print of a value to see it before executing the expect check.
+
 test('can log in', async ({ page }) => {
   await page.goto('https://www.w3schools.com/playwright/practice/login.html');
   await page.getByLabel('Username').fill('student');
