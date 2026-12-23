@@ -53,9 +53,25 @@ start the test and another for the extra commands.
 
 test_003_list_of_elements.spec
 Add as header: import { debugRepl } from '../helpers/debugRepl';
-As a breakpoint : await debugRepl({ page, expect }); // ⏸ pause here and try commands live
+Add a breakpoint : await debugRepl({ page, expect });
 In terminal execute your test : npx playwright test tests/test_003 --project chromium --headed
-Wait for this in T1: ⏸  Test paused. In another terminal run:  nc localhost 5001
-Your test will pause.
-Open a new terminal and type : "nc localhost 5001" -> you will see "pw>"
+Wait for this in T1: ⏸  Test paused. 
+In another terminal run:  nc localhost 5001
 here you can execute commands that will imediatly have an impact on your Debug Browser.
+
+# Another solution is to check a value of an await by logging its value in console.
+const alertText = await page.getByRole('alert').textContent();
+console.log('Alert text:', alertText);
+Add a breakpoint after/
+Run with Debug.
+When test will stop at breakpoint wheck in console for your printed log.
+
+# Add a console log:
+console.log('header of a custom console log:');
+console.log('Number of completed items:', await todoItems.count());
+
+
+### Usefull webpages to play with automation
+
+https://www.w3schools.com/playwright/practice/todo.html
+https://demo.playwright.dev/todomvc/#/

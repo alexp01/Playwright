@@ -26,8 +26,9 @@ test('test', async ({ page }) => {
   // Open a new terminal and type : "nc localhost 5001" -> you will see "pw>"
   // here you can execute commands that will imediatly have an impact on your Debug Browser.
 
-  await page.pause(); // this is a normal pause.
-  
+  // await page.pause(); // this is a normal pause.
+  await debugRepl({ page, expect });
+
   await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('Item 99');
   await page.getByRole('textbox', { name: 'What needs to be done?' }).press('Enter');
 
