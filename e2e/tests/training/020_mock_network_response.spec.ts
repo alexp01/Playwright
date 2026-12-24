@@ -13,7 +13,7 @@ test('shows mocked products', async ({ page }) => {
     });
   });
 
-  await page.goto('shop.html');
+  await page.goto('https://www.w3schools.com/playwright/practice/shop.html');
   await expect(page.getByTestId('product')).toHaveCount(2);
   await expect(page.getByRole('heading', { name: 'Test Phone' })).toBeVisible();
   await expect(page.getByRole('status')).toHaveText('2 products');
