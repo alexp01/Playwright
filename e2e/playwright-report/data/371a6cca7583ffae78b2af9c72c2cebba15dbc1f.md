@@ -1,0 +1,54 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - link "Practice Home" [ref=e4] [cursor=pointer]:
+        - /url: index.html
+      - link "Login" [ref=e5] [cursor=pointer]:
+        - /url: login.html
+      - link "Todo" [ref=e6] [cursor=pointer]:
+        - /url: todo.html
+      - link "Form" [ref=e7] [cursor=pointer]:
+        - /url: form.html
+      - link "Shop" [ref=e8] [cursor=pointer]:
+        - /url: shop.html
+  - main [ref=e9]:
+    - heading "Sign Up" [level=1] [ref=e10]
+    - generic [ref=e11]:
+      - generic [ref=e12]: Full name
+      - textbox "Full name" [ref=e13]:
+        - /placeholder: Your name
+        - text: Ada Lovelace
+      - generic [ref=e14]: Email
+      - textbox "Email" [ref=e15]:
+        - /placeholder: you@example.com
+        - text: ada@example.com
+      - generic [ref=e16]: Age
+      - spinbutton "Age" [ref=e17]: "36"
+      - generic [ref=e18]: Course
+      - combobox "Course" [ref=e19]:
+        - option "Choose a course"
+        - option "HTML"
+        - option "CSS"
+        - option "JavaScript" [selected]
+        - option "Python"
+      - generic [ref=e20]: Start date
+      - textbox "Start date" [ref=e21]: 2027-01-15
+      - group "Level" [ref=e22]:
+        - generic [ref=e23]: Level
+        - radio "Beginner" [ref=e24]
+        - text: Beginner
+        - radio "Advanced" [checked] [active] [ref=e25]
+        - text: Advanced
+      - generic [ref=e26]: Profile photo
+      - button "Profile photo" [ref=e27]
+      - generic [ref=e28]: About you
+      - textbox "About you" [ref=e29]
+      - paragraph [ref=e30]:
+        - checkbox "I accept the terms" [ref=e31]
+        - text: I accept the terms
+      - paragraph [ref=e32]:
+        - button "Sign up" [ref=e33] [cursor=pointer]
+```

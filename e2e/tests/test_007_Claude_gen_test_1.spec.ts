@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+// This is a Claude generated code using Playright MCP
 
 const LOGIN_URL = 'https://www.w3schools.com/playwright/practice/login.html';
 const VALID_USER = 'student';
