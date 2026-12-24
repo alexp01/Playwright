@@ -77,6 +77,11 @@ console.log('header of a custom console log:');
 console.log('Number of completed items:', await todoItems.count());
 
 
+### Usefull
+1. Assertion will wait ( 5 sec default, until timeout)
+2. Generic assertion do not wait and they should be used to check value of variables.
+
+
 ### Usefull webpages to play with automation
 
 https://www.w3schools.com/playwright/practice/todo.html

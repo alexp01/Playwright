@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { debugRepl } from '../helpers/debugRepl';
+import { debugRepl } from '../../helpers/debugRepl';
 
 // This test is to see how can you execute a command on Live and have a feedback on browser.
 // It needs 2 Terminals
